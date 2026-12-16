@@ -1,0 +1,37 @@
+indicator,unit,n,mean_1984_88,mean_1994_98,mean_1999_2003,MK_S,MK_p,sens_slope_per_yr
+Water area — Central,km²,18,533.280,136.441,127.214,-55.000,0.041,-20.893
+Water area — Full_AOI,km²,18,3907.198,3060.376,2246.681,-19.000,0.495,-90.153
+Water area — Hammar,km²,18,965.702,278.320,358.290,-39.000,0.150,-33.826
+Water area — Hawizeh,km²,18,727.479,979.710,500.723,-12.000,0.677,-9.781
+Marsh climate — annual_precip_mm,mm,20,132.633,144.760,178.770,82.000,0.009,2.351
+Marsh climate — mean_temp_C,°C,20,25.709,26.294,26.775,98.000,0.002,0.077
+Population — Iran,people,20,51443703.800,62953392.400,67219342.400,190.000,0.000,947448.542
+Population — Iraq,people,20,16099635.200,21505596.000,25213528.200,190.000,0.000,634992.167
+Population — Syria,people,20,11011620.200,15016288.600,17054983.000,190.000,0.000,404537.389
+Population — Turkey,people,20,51758450.400,61919364.400,66228707.400,190.000,0.000,975816.607
+Irrigated % — Syria,%,1,,,9.853,,,
+Irrigated % — Turkey,%,14,,7.805,8.202,11.000,0.584,0.026
+Freshwater withdrawal — Iran,bn m³,20,60.302,83.021,89.658,190.000,0.000,1.930
+Freshwater withdrawal — Iraq,bn m³,20,41.438,56.717,63.300,172.000,0.000,1.562
+Freshwater withdrawal — Syria,bn m³,20,9.102,14.050,15.226,178.000,0.000,0.457
+Freshwater withdrawal — Turkey,bn m³,12,,34.299,39.592,54.000,0.000,0.675
+Agric. % GDP — Iran,%,20,14.399,10.975,8.514,-136.000,0.000,-0.385
+Agric. % GDP — Iraq,%,20,14.294,15.732,7.147,-40.000,0.206,-0.368
+Agric. % GDP — Syria,%,20,23.863,27.784,24.808,4.000,0.922,0.053
+Agric. % GDP — Turkey,%,20,19.096,12.429,9.837,-162.000,0.000,-0.620
+Total withdrawal — Iran,10⁹ m³/yr,20,60.302,83.024,89.720,190.000,0.000,1.935
+Total withdrawal — Iraq,10⁹ m³/yr,20,41.438,56.720,63.307,172.000,0.000,1.562
+Total withdrawal — Syria,10⁹ m³/yr,20,9.102,14.050,15.675,188.000,0.000,0.461
+Total withdrawal — Turkey,10⁹ m³/yr,12,,34.299,38.172,60.000,0.000,0.675
+Agric. withdrawal — Iran,10⁹ m³/yr,11,,76.496,83.620,55.000,0.000,1.400
+Agric. withdrawal — Iraq,10⁹ m³/yr,20,39.842,46.952,50.428,132.000,0.000,0.763
+Agric. withdrawal — Syria,10⁹ m³/yr,11,,12.526,13.790,49.000,0.000,0.302
+Agric. withdrawal — Turkey,10⁹ m³/yr,12,,27.200,30.525,50.000,0.001,1.075
+Country rainfall — Iran,mm/yr,20,228.524,232.804,199.938,-28.000,0.381,-1.325
+Country rainfall — Iraq,mm/yr,20,213.712,199.596,191.282,-8.000,0.820,-0.234
+Country rainfall — Syria,mm/yr,20,326.508,308.384,296.458,20.000,0.538,1.656
+Country rainfall — Turkey,mm/yr,20,605.808,626.604,590.772,40.000,0.206,3.929
+Country temperature — Iran,°C,20,17.538,17.980,18.614,101.000,0.001,0.077
+Country temperature — Iraq,°C,20,22.152,22.740,23.110,97.000,0.002,0.062
+Country temperature — Syria,°C,20,17.920,18.512,18.780,85.000,0.006,0.056
+Country temperature — Turkey,°C,20,10.828,11.376,11.720,80.000,0.010,0.050
