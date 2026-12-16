@@ -99,7 +99,7 @@ These are open limitations of the analysis, which the next steps below address.
 - **Country statistics are coarse.** World Bank and AQUASTAT data cover whole countries, not just the river basin, and many AQUASTAT series are interpolated between a few survey years. For example, Iraq's irrigated area is held constant for the whole period, likely due to missing reports during sanctions. These series show direction and rough size, not precise values.
 - **Attribution is structural, not quantitative.** The evidence shows which explanations are consistent with the data. It cannot prove intent or assign exact shares to each driver.
 
-## Next steps
+## Possible extensions
 
 - [ ] Add upstream river discharge and dam regulation data (for example the Global Dam Watch degree-of-regulation index) to test catchment inputs directly
 - [ ] Extend the analysis past 2003 using the continued JRC record to track the post-2003 reflooding and the longer-term effect of the Karkheh Dam
